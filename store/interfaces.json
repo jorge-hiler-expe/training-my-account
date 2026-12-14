@@ -1,0 +1,11 @@
+{
+  "my-account-link.contact-info": {
+    "component": "ContactInfoLink"
+  },
+  "my-account-page.contact-info": {
+    "component": "ContactInfoPage"
+  },
+  "my-orders-extra-actions.order-help": {
+    "component": "OrderHelp"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "store/my-account.contact-info.link": "Label of the new tab in the My Account menu",
+  "store/my-account.contact-info.title": "Title of the contact info page",
+  "store/my-account.contact-info.intro": "Text under the title",
+  "store/my-account.contact-info.name": "Label: customer name",
+  "store/my-account.contact-info.email": "Label: customer email",
+  "store/my-account.contact-info.phone": "Label: customer phone",
+  "store/my-account.contact-info.empty": "Shown when a profile field is empty",
+  "store/my-account.contact-info.channel": "Label of the preferred contact channel select",
+  "store/my-account.contact-info.channel.whatsapp": "Channel option: WhatsApp",
+  "store/my-account.contact-info.channel.email": "Channel option: email",
+  "store/my-account.contact-info.channel.phone": "Channel option: phone call",
+  "store/my-account.contact-info.save": "Save button",
+  "store/my-account.contact-info.saved": "Confirmation after saving",
+  "store/my-account.contact-info.loading": "Loading text",
+  "store/my-account.contact-info.error": "Error text when the profile cannot be loaded",
+  "store/my-orders.order-help.copy": "Button in each order of My Orders: copies the order number",
+  "store/my-orders.order-help.copied": "Text after copying the order number"
+}

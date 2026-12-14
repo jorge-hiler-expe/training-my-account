@@ -1,0 +1,19 @@
+{
+  "store/my-account.contact-info.link": "My contact info",
+  "store/my-account.contact-info.title": "My contact info",
+  "store/my-account.contact-info.intro": "This is how we contact you about your orders. Edit it in Profile.",
+  "store/my-account.contact-info.name": "Name",
+  "store/my-account.contact-info.email": "Email",
+  "store/my-account.contact-info.phone": "Phone",
+  "store/my-account.contact-info.empty": "Not set",
+  "store/my-account.contact-info.channel": "How do you prefer to be contacted?",
+  "store/my-account.contact-info.channel.whatsapp": "WhatsApp",
+  "store/my-account.contact-info.channel.email": "Email",
+  "store/my-account.contact-info.channel.phone": "Phone call",
+  "store/my-account.contact-info.save": "Save preference",
+  "store/my-account.contact-info.saved": "Preference saved",
+  "store/my-account.contact-info.loading": "Loading your info…",
+  "store/my-account.contact-info.error": "We could not load your info. Try again.",
+  "store/my-orders.order-help.copy": "Copy order number",
+  "store/my-orders.order-help.copied": "Copied!"
+}

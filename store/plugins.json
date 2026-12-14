@@ -1,0 +1,5 @@
+{
+  "my-account-menu > my-account-link": "my-account-link.contact-info",
+  "my-account-pages > my-account-page": "my-account-page.contact-info",
+  "my-orders-extra-actions-container > my-orders-extra-actions": "my-orders-extra-actions.order-help"
+}

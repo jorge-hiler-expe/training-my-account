@@ -1,0 +1,21 @@
+{
+  "vendor": "experimentality",
+  "name": "training-my-account",
+  "version": "0.0.1",
+  "title": "VTEX IO Training - My Account",
+  "description": "Session 6 example: a new My Account page with its menu link, and an extra action in My Orders.",
+  "builders": {
+    "react": "3.x",
+    "store": "0.x",
+    "messages": "1.x"
+  },
+  "dependencies": {
+    "vtex.my-account-commons": "1.x",
+    "vtex.my-account": "1.x",
+    "vtex.my-orders-app": "3.x",
+    "vtex.store-graphql": "2.x",
+    "vtex.styleguide": "9.x",
+    "vtex.css-handles": "1.x"
+  },
+  "$schema": "https://raw.githubusercontent.com/vtex/node-vtex-api/master/gen/manifest.schema"
+}

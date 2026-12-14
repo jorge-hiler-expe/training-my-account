@@ -1,0 +1,8 @@
+query ContactProfile {
+  profile @context(provider: "vtex.store-graphql") {
+    firstName
+    lastName
+    email
+    homePhone
+  }
+}

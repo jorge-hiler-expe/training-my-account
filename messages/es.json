@@ -1,0 +1,19 @@
+{
+  "store/my-account.contact-info.link": "Mis datos de contacto",
+  "store/my-account.contact-info.title": "Mis datos de contacto",
+  "store/my-account.contact-info.intro": "Así te contactamos sobre tus pedidos. Los datos se editan en Perfil.",
+  "store/my-account.contact-info.name": "Nombre",
+  "store/my-account.contact-info.email": "Correo",
+  "store/my-account.contact-info.phone": "Teléfono",
+  "store/my-account.contact-info.empty": "Sin registrar",
+  "store/my-account.contact-info.channel": "¿Por dónde prefieres que te contactemos?",
+  "store/my-account.contact-info.channel.whatsapp": "WhatsApp",
+  "store/my-account.contact-info.channel.email": "Correo",
+  "store/my-account.contact-info.channel.phone": "Llamada",
+  "store/my-account.contact-info.save": "Guardar preferencia",
+  "store/my-account.contact-info.saved": "Preferencia guardada",
+  "store/my-account.contact-info.loading": "Cargando tus datos…",
+  "store/my-account.contact-info.error": "No pudimos cargar tus datos. Intenta de nuevo.",
+  "store/my-orders.order-help.copy": "Copiar n.º de pedido",
+  "store/my-orders.order-help.copied": "¡Copiado!"
+}
