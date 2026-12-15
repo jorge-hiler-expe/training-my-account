@@ -15,5 +15,9 @@
   "store/my-account.contact-info.loading": "Loading your info…",
   "store/my-account.contact-info.error": "We could not load your info. Try again.",
   "store/my-orders.order-help.copy": "Copy order number",
-  "store/my-orders.order-help.copied": "Copied!"
+  "store/my-orders.order-help.copied": "Copied!",
+  "store/my-account.gifts.link": "Meus presentes",
+  "store/my-account.gifts.title": "Meus presentes",
+  "store/my-account.gifts.empty": "Você ainda não enviou presentes.",
+  "store/my-account.gifts.error": "Não foi possível carregar seus presentes. Tente novamente."
 }

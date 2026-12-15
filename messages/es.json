@@ -15,5 +15,9 @@
   "store/my-account.contact-info.loading": "Cargando tus datos…",
   "store/my-account.contact-info.error": "No pudimos cargar tus datos. Intenta de nuevo.",
   "store/my-orders.order-help.copy": "Copiar n.º de pedido",
-  "store/my-orders.order-help.copied": "¡Copiado!"
+  "store/my-orders.order-help.copied": "¡Copiado!",
+  "store/my-account.gifts.link": "Mis regalos",
+  "store/my-account.gifts.title": "Mis regalos",
+  "store/my-account.gifts.empty": "Todavía no has enviado regalos.",
+  "store/my-account.gifts.error": "No pudimos cargar tus regalos. Intenta de nuevo."
 }

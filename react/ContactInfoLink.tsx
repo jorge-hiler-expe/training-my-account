@@ -11,8 +11,8 @@ interface Props {
 }
 
 /**
- * my-account-link block: adds "Mis datos de contacto" to the My Account menu.
- * The path must match a <Route> declared in ContactInfoPage.
+ * my-account-link block: adds "Mis datos de contacto" and "Mis regalos" to the
+ * My Account menu. Each path must match a <Route> declared in ContactInfoPage.
  */
 function ContactInfoLink({ render }: Props) {
   const intl = useIntl()
@@ -22,8 +22,11 @@ function ContactInfoLink({ render }: Props) {
       name: intl.formatMessage({ id: 'store/my-account.contact-info.link' }),
       path: '/contact-info',
     },
-    // WORKSHOP · Bloque 6: add the "Mis regalos" link here
-    // (message id store/my-account.gifts.link, path /gifts)
+    // WORKSHOP · Bloque 6: same block, one more link
+    {
+      name: intl.formatMessage({ id: 'store/my-account.gifts.link' }),
+      path: '/gifts',
+    },
   ])
 }
 

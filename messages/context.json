@@ -15,5 +15,9 @@
   "store/my-account.contact-info.loading": "Loading text",
   "store/my-account.contact-info.error": "Error text when the profile cannot be loaded",
   "store/my-orders.order-help.copy": "Button in each order of My Orders: copies the order number",
-  "store/my-orders.order-help.copied": "Text after copying the order number"
+  "store/my-orders.order-help.copied": "Text after copying the order number",
+  "store/my-account.gifts.link": "Label of the \"My gifts\" tab in the My Account menu",
+  "store/my-account.gifts.title": "Title of the My gifts page",
+  "store/my-account.gifts.empty": "Shown when the shopper has no orders marked as a gift",
+  "store/my-account.gifts.error": "Error text when the orders cannot be loaded"
 }
