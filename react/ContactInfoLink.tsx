@@ -22,6 +22,8 @@ function ContactInfoLink({ render }: Props) {
       name: intl.formatMessage({ id: 'store/my-account.contact-info.link' }),
       path: '/contact-info',
     },
+    // WORKSHOP · Bloque 6: add the "Mis regalos" link here
+    // (message id store/my-account.gifts.link, path /gifts)
   ])
 }
 

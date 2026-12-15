@@ -19,3 +19,16 @@ vtex link
 ```
 
 Open `https://{workspace}--{account}.myvtex.com/account#/contact-info` logged in as a shopper.
+
+## Workshop S7: "Mis regalos"
+
+Starting point for the session 7 workshop (block 6). Look for the `WORKSHOP · Bloque 6` comments.
+
+| File | What is added |
+| --- | --- |
+| `react/components/GiftList/index.tsx` | The "Mis regalos" page. |
+| `react/ContactInfoLink.tsx` | One more link (`/gifts`). |
+| `react/ContactInfoPage.tsx` | One more route (`/gifts`). |
+| `messages/*.json` | `store/my-account.gifts.*` in `es`, `en`, `pt` and `context` (pure JSON: no comments there). |
+
+`store/plugins.json` does not change.
