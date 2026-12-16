@@ -2,6 +2,8 @@ import React, { useCallback, useState } from 'react'
 import { defineMessages, FormattedMessage } from 'react-intl'
 import { useCssHandles, applyModifiers } from 'vtex.css-handles'
 
+import { useAppSettings } from '../../shared/useAppSettings'
+
 const CSS_HANDLES = ['orderHelp'] as const
 
 const messages = defineMessages({
@@ -21,6 +23,7 @@ interface Props {
 function OrderHelp({ orderId }: Props) {
   const { handles } = useCssHandles(CSS_HANDLES)
   const [copied, setCopied] = useState(false)
+  const { settings, loading } = useAppSettings()
 
   const handleClick = useCallback(async () => {
     // Runs only on click, so navigator is always defined here
@@ -28,6 +31,9 @@ function OrderHelp({ orderId }: Props) {
     setCopied(true)
     setTimeout(() => setCopied(false), 2000)
   }, [orderId])
+
+  // Turned off in the app settings (and hidden while they load)
+  if (loading || !settings.showOrderHelp) return null
 
   return (
     <button

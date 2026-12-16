@@ -1,0 +1,7 @@
+# Public settings of this app (settingsSchema with "access": "public" in manifest.json)
+query AppSettings($app: String, $version: String) {
+  publicSettingsForApp(app: $app, version: $version)
+    @context(provider: "vtex.apps-graphql") {
+    message
+  }
+}

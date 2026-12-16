@@ -4,6 +4,8 @@ import { ContentWrapper } from 'vtex.my-account-commons'
 import { Spinner } from 'vtex.styleguide'
 import { useCssHandles } from 'vtex.css-handles'
 
+import { useAppSettings } from '../../shared/useAppSettings'
+
 // WORKSHOP · Bloque 6: "Mis regalos" page, at /account#/gifts
 
 const APP_ID = 'sirena-gift'
@@ -82,8 +84,12 @@ async function fetchOrderDetail(orderId: string): Promise<OrderDetail | null> {
 
 // The user orders API only returns the orders of the logged-in shopper.
 // The list does not bring customData: it comes in the detail of each order.
-async function fetchGiftOrders(): Promise<GiftOrder[]> {
-  const response = await fetch('/api/oms/user/orders?page=1&per_page=10', REQUEST)
+async function fetchGiftOrders(limit: number): Promise<GiftOrder[]> {
+  // limit = giftOrdersToCheck in the app settings: one detail request per order
+  const response = await fetch(
+    `/api/oms/user/orders?page=1&per_page=${limit}`,
+    REQUEST
+  )
 
   if (!response.ok) throw new Error(`Orders API answered ${response.status}`)
 
@@ -105,11 +111,15 @@ function GiftListContent() {
   const { handles } = useCssHandles(CSS_HANDLES)
   const [gifts, setGifts] = useState<GiftOrder[] | null>(null)
   const [failed, setFailed] = useState(false)
+  const { settings, loading } = useAppSettings()
+  const limit = settings.giftOrdersToCheck
 
   useEffect(function loadGifts() {
+    if (loading) return undefined
+
     let active = true
 
-    fetchGiftOrders()
+    fetchGiftOrders(limit)
       .then(function onGifts(result) {
         if (active) setGifts(result)
       })
@@ -121,7 +131,7 @@ function GiftListContent() {
     return function cancel() {
       active = false
     }
-  }, [])
+  }, [loading, limit])
 
   if (failed) {
     return (

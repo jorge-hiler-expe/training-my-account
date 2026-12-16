@@ -32,3 +32,18 @@ Starting point for the session 7 workshop (block 6). Look for the `WORKSHOP · B
 | `messages/*.json` | `store/my-account.gifts.*` in `es`, `en`, `pt` and `context` (pure JSON: no comments there). |
 
 `store/plugins.json` does not change.
+
+## App settings
+
+`manifest.json` declares a `settingsSchema` (`"access": "public"`) with basic options:
+
+| Setting | Default | Effect |
+| --- | --- | --- |
+| `showContactInfo` | `true` | Link and page "Mis datos de contacto" (`/account#/contact-info`) |
+| `showGifts` | `true` | Link and page "Mis regalos" (`/account#/gifts`) |
+| `giftOrdersToCheck` | `10` | Recent orders checked by "Mis regalos" (1 to 30) |
+| `showOrderHelp` | `true` | "Copiar n.º de pedido" button in My Orders |
+
+They are edited in the Admin (Apps › training-my-account › Settings, in the workspace) and read in
+React with `useAppSettings()` (`react/shared/useAppSettings.ts`), a `publicSettingsForApp` query of
+`vtex.apps-graphql`. Public settings reach the browser: never put keys or tokens there.

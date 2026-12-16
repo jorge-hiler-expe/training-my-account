@@ -15,7 +15,41 @@
     "vtex.my-orders-app": "3.x",
     "vtex.store-graphql": "2.x",
     "vtex.styleguide": "9.x",
-    "vtex.css-handles": "1.x"
+    "vtex.css-handles": "1.x",
+    "vtex.apps-graphql": "3.x"
+  },
+  "settingsSchema": {
+    "title": "Training · My Account",
+    "description": "Configuración básica de las páginas de Mi cuenta. Todo es público: no guardes llaves ni datos sensibles aquí.",
+    "type": "object",
+    "access": "public",
+    "properties": {
+      "showContactInfo": {
+        "title": "Mostrar \"Mis datos de contacto\"",
+        "description": "Agrega el enlace y la página /account#/contact-info.",
+        "type": "boolean",
+        "default": true
+      },
+      "showGifts": {
+        "title": "Mostrar \"Mis regalos\"",
+        "description": "Agrega el enlace y la página /account#/gifts.",
+        "type": "boolean",
+        "default": true
+      },
+      "giftOrdersToCheck": {
+        "title": "Pedidos a revisar en \"Mis regalos\"",
+        "description": "Cuántos pedidos recientes se revisan para buscar regalos (1 a 30). Cada uno es una petición.",
+        "type": "integer",
+        "default": 10,
+        "minimum": 1,
+        "maximum": 30
+      },
+      "showOrderHelp": {
+        "title": "Mostrar \"Copiar n.º de pedido\" en Mis pedidos",
+        "type": "boolean",
+        "default": true
+      }
+    }
   },
   "$schema": "https://raw.githubusercontent.com/vtex/node-vtex-api/master/gen/manifest.schema"
 }
